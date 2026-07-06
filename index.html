@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="quiz-shell">
+      <header class="quiz-header">
+        <h1>Quiz Game</h1>
+        <p>Test your knowledge with single-choice, multi-select, and fill-in questions.</p>
+      </header>
+
+      <main class="quiz-card">
+        <div id="questionMeta" class="question-meta"></div>
+        <div id="questionText" class="question-text"></div>
+        <form id="questionForm" class="question-form"></form>
+        <div class="quiz-controls">
+          <button id="nextBtn" class="btn btn-primary">Next</button>
+          <button id="restartBtn" class="btn btn-secondary">Restart</button>
+        </div>
+      </main>
+
+      <section id="resultPanel" class="result-panel hidden">
+        <h2>Your Score</h2>
+        <p id="resultText"></p>
+        <button id="playAgainBtn" class="btn btn-primary">Play Again</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
